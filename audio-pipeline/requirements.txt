@@ -1,0 +1,10 @@
+# Core audio pipeline (with --mock mode) uses Python 3.10+ standard library only.
+
+# Open-source Vietnamese TTS (install separately per README.md and verify LICENSE before monetization):
+# vieneu>=0.1.0
+
+# Optional word-level timestamps for karaoke subtitles (--whisper flag):
+# faster-whisper>=1.1.0
+
+# Unit testing:
+pytest>=8.0.0

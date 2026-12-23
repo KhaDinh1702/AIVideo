@@ -1,0 +1,856 @@
+{
+  "id": "lab-001-ca-phe-phin",
+  "labCode": "LAB #001",
+  "series": "PERFECT RATIO",
+  "channel": "Viet Pantry Lab",
+  "lang": "vi",
+  "supportedLangs": [
+    "vi",
+    "en"
+  ],
+  "title": "Ly cà phê phin hoàn hảo",
+  "subtitle": "Tỷ lệ khởi điểm tham khảo • ước tính theo gu phổ thông",
+  "disclaimer": "Thông số nhiệt độ, định lượng, thời gian và chi phí là tỷ lệ khởi điểm tham khảo (ước tính, tùy gu và cỡ rang).",
+  "translations": {
+    "en": {
+      "title": "The Perfect Vietnamese Phin Coffee",
+      "subtitle": "Reference starting ratio • estimated for medium-dark roast",
+      "disclaimer": "Temperature, dose, brew time, and cost are reference starting points and vary by roast and taste."
+    }
+  },
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "paddingSec": 0.35,
+    "tailHoldSec": 0.4
+  },
+  "audio": {
+    "fullAudioPath": "/audio/episode_full.wav",
+    "bgmPath": null,
+    "bgmVolumeDb": -20,
+    "voiceId": "Adam bựa",
+    "useWhisper": false,
+    "ttsMode": "vieneu",
+    "totalDurationSec": 46.9
+  },
+  "hostIntro": {
+    "enabled": true,
+    "slot": "intro",
+    "frameStyle": "box4x3",
+    "titleTop": "VIET PANTRY LAB",
+    "subtitleEpisode": "LAB #001 · Cà phê phin",
+    "ttsText": "Không cần quán, không cần đoán. Viet Pantry Lab — hôm nay: giải phẫu ổ bánh mì hoàn hảo.",
+    "audioFile": "audio/intro_dynamic.wav",
+    "durationSec": 5.79,
+    "sfxFile": "assets/sfx/intro_tick.wav",
+    "transitionType": "expand-grid",
+    "transitionFrames": 14,
+    "overlayStartSec": 0.25,
+    "overlayEndSec": 3.4,
+    "showRetroVignette": true,
+    "ttsCacheHash": "f2c268e219230639",
+    "normalizedTtsText": "Không cần quán, không cần đoán. Viet Pantry Lab, hôm nay: giải phẫu ổ bánh mì hoàn hảo.",
+    "ttsDurationSec": 5.44
+  },
+  "hostOutro": {
+    "enabled": false,
+    "slot": "outro",
+    "frameStyle": "box4x3",
+    "titleTop": "VIET PANTRY LAB",
+    "subtitleEpisode": "Hẹn gặp lại ở tập sau",
+    "ttsText": "",
+    "audioFile": "audio/outro_dynamic.wav",
+    "durationSec": 3,
+    "transitionType": "fade-grid",
+    "transitionFrames": 12,
+    "overlayStartSec": 0.2,
+    "overlayEndSec": 2.5,
+    "showRetroVignette": true
+  },
+  "specItems": [
+    {
+      "label": "BỘT CÀ PHÊ",
+      "value": "25g",
+      "note": "Xay vừa thô",
+      "accent": "phin"
+    },
+    {
+      "label": "NHIỆT NƯỚC",
+      "value": "~92°C",
+      "note": "Khoảng 90–95°C",
+      "accent": "matcha"
+    },
+    {
+      "label": "Ủ NỞ (BLOOM)",
+      "value": "25ml / 30s",
+      "note": "Cho bột nở đều",
+      "accent": "amber"
+    },
+    {
+      "label": "RÓT CHIẾT XUẤT",
+      "value": "+70ml",
+      "note": "Rót nhẹ tay",
+      "accent": "phin"
+    },
+    {
+      "label": "THỜI GIAN",
+      "value": "4–5 phút",
+      "note": "Thu ~50ml đậm",
+      "accent": "matcha"
+    },
+    {
+      "label": "SỮA ĐẶC & ĐÁ",
+      "value": "25g",
+      "note": "Tùy chỉnh theo gu",
+      "accent": "amber"
+    }
+  ],
+  "costCompare": {
+    "title": "CHI PHÍ ƯỚC TÍNH",
+    "unitLabel": "/ LY",
+    "homeLabel": "Tự pha tại nhà",
+    "homeCostK": 10,
+    "marketLabel": "Mua ngoài quán (tham khảo)",
+    "marketCostMinK": 35,
+    "marketCostMaxK": 45
+  },
+  "spec": {
+    "coffeeDoseG": 25,
+    "grindLabel": "Vừa thô (đường cát lớn)",
+    "waterTempMinC": 90,
+    "waterTempMaxC": 95,
+    "waterTempTargetC": 92,
+    "bloomWaterMl": 25,
+    "bloomSec": 30,
+    "mainWaterMl": 70,
+    "extractMinMin": 4,
+    "extractMaxMin": 5,
+    "yieldMl": 50,
+    "condensedMilkG": 25,
+    "homeCostK": 10,
+    "cafeCostMinK": 35,
+    "cafeCostMaxK": 45
+  },
+  "scenes": [
+    {
+      "id": "scene-01-hook",
+      "type": "hook",
+      "stepLabel": "HYPOTHESIS",
+      "title": "Vì sao phin tự pha hay hỏng vị?",
+      "displayText": "Tự pha phin ~10K sao hay đắng khét hoặc nhạt? Khác biệt ở 3 con số này.",
+      "ttsText": "Cà phê phin tự pha chỉ khoảng mười nghìn, mà hay bị đắng khét hoặc nhạt. Khác biệt nằm ở ba con số này anh kể cho nghe nhé heheeeeee cùng theo anh khám phá",
+      "imageAsset": "/assets/robloxscreenshot20260831_220647598.png",
+      "audioFile": "/audio/scene-01-hook.wav",
+      "startSec": 5.79,
+      "durationSec": 10.24,
+      "paddingAfterSec": 0.35,
+      "wordTimings": [],
+      "translations": {
+        "en": {
+          "title": "Why home phin coffee misses the mark",
+          "displayText": "Why does ~10K home phin taste burnt or watery? It comes down to 3 numbers.",
+          "ttsText": "Home brewed phin coffee costs around ten thousand dong, yet often turns out burnt or watery. The difference is in these three numbers."
+        }
+      },
+      "normalizedTtsText": "Cà phê phin tự pha chỉ khoảng mười nghìn, mà hay bị đắng khét hoặc nhạt. Khác biệt nằm ở ba con số này anh kể cho nghe nhé heheeeeee cùng theo anh khám phá",
+      "ttsCacheHash": "fe5c217bf32a4da5"
+    },
+    {
+      "id": "scene-02-dose-grind",
+      "type": "dose-grind",
+      "stepLabel": "VAR 01 / 03",
+      "title": "Định lượng & cỡ xay chuẩn",
+      "displayText": "1) 25g cà phê xay vừa thô — lắc phẳng, đặt nắp gài nhẹ tay.",
+      "ttsText": "Một: dùng hai mươi lăm gam cà phê xay vừa thô, như đường cát lớn. Lắc phẳng mặt rồi đặt nắp gài nhẹ tay.",
+      "imageAsset": null,
+      "audioFile": "/audio/scene-02-dose-grind.wav",
+      "startSec": 16.38,
+      "durationSec": 5.2,
+      "paddingAfterSec": 0.35,
+      "wordTimings": [
+        {
+          "word": "Một",
+          "startSec": 0,
+          "endSec": 0.26
+        },
+        {
+          "word": "dùng",
+          "startSec": 0.26,
+          "endSec": 0.52
+        },
+        {
+          "word": "25g",
+          "startSec": 0.52,
+          "endSec": 1.12
+        },
+        {
+          "word": "cà",
+          "startSec": 1.12,
+          "endSec": 1.32
+        },
+        {
+          "word": "phê",
+          "startSec": 1.32,
+          "endSec": 1.52
+        },
+        {
+          "word": "say",
+          "startSec": 1.52,
+          "endSec": 1.66
+        },
+        {
+          "word": "vừa",
+          "startSec": 1.66,
+          "endSec": 1.9
+        },
+        {
+          "word": "thô,",
+          "startSec": 1.9,
+          "endSec": 2.14
+        },
+        {
+          "word": "như",
+          "startSec": 2.34,
+          "endSec": 2.48
+        },
+        {
+          "word": "đường",
+          "startSec": 2.48,
+          "endSec": 2.68
+        },
+        {
+          "word": "các",
+          "startSec": 2.68,
+          "endSec": 2.8
+        },
+        {
+          "word": "lớn,",
+          "startSec": 2.8,
+          "endSec": 3.24
+        },
+        {
+          "word": "lắp",
+          "startSec": 3.26,
+          "endSec": 3.6
+        },
+        {
+          "word": "phẳng",
+          "startSec": 3.6,
+          "endSec": 3.78
+        },
+        {
+          "word": "mặt",
+          "startSec": 3.78,
+          "endSec": 3.94
+        },
+        {
+          "word": "rồi",
+          "startSec": 3.94,
+          "endSec": 4.06
+        },
+        {
+          "word": "đặt",
+          "startSec": 4.06,
+          "endSec": 4.26
+        },
+        {
+          "word": "nắp",
+          "startSec": 4.26,
+          "endSec": 4.46
+        },
+        {
+          "word": "gài",
+          "startSec": 4.46,
+          "endSec": 4.58
+        },
+        {
+          "word": "nhẹ",
+          "startSec": 4.58,
+          "endSec": 4.76
+        },
+        {
+          "word": "đây.",
+          "startSec": 4.76,
+          "endSec": 4.88
+        }
+      ],
+      "translations": {
+        "en": {
+          "title": "Dose & medium-coarse grind",
+          "displayText": "1) 25g medium-coarse coffee — shake level, rest the press gently.",
+          "ttsText": "One: use twenty five grams of medium coarse coffee, like raw sugar. Shake it level and rest the gravity press lightly."
+        }
+      },
+      "normalizedTtsText": "Một: dùng hai mươi lăm gam cà phê xay vừa thô, như đường cát lớn. Lắc phẳng mặt rồi đặt nắp gài nhẹ tay."
+    },
+    {
+      "id": "scene-03-temperature",
+      "type": "temperature",
+      "stepLabel": "VAR 02 / 03",
+      "title": "Kiểm soát nhiệt độ nước",
+      "displayText": "2) Tránh nước 100°C sôi gắt — để nguội về khoảng 92°C.",
+      "ttsText": "Hai: đừng dùng nước sôi sùng sục vì dễ làm cháy bột và đắng gắt. Để nước nghỉ xuống khoảng chín mươi hai độ xê là đẹp.",
+      "imageAsset": null,
+      "audioFile": "/audio/scene-03-temperature.wav",
+      "startSec": 21.93,
+      "durationSec": 5.36,
+      "paddingAfterSec": 0.35,
+      "wordTimings": [
+        {
+          "word": "2",
+          "startSec": 0,
+          "endSec": 0.18
+        },
+        {
+          "word": "đừng",
+          "startSec": 0.18,
+          "endSec": 0.34
+        },
+        {
+          "word": "dùng",
+          "startSec": 0.34,
+          "endSec": 0.52
+        },
+        {
+          "word": "nước",
+          "startSec": 0.52,
+          "endSec": 0.68
+        },
+        {
+          "word": "xôi",
+          "startSec": 0.68,
+          "endSec": 0.9
+        },
+        {
+          "word": "sùng",
+          "startSec": 0.9,
+          "endSec": 1.06
+        },
+        {
+          "word": "sục",
+          "startSec": 1.06,
+          "endSec": 1.3
+        },
+        {
+          "word": "vì",
+          "startSec": 1.3,
+          "endSec": 1.48
+        },
+        {
+          "word": "dễ",
+          "startSec": 1.48,
+          "endSec": 1.68
+        },
+        {
+          "word": "làm",
+          "startSec": 1.68,
+          "endSec": 1.84
+        },
+        {
+          "word": "cháy",
+          "startSec": 1.84,
+          "endSec": 2.08
+        },
+        {
+          "word": "bột",
+          "startSec": 2.08,
+          "endSec": 2.26
+        },
+        {
+          "word": "và",
+          "startSec": 2.26,
+          "endSec": 2.4
+        },
+        {
+          "word": "đắng",
+          "startSec": 2.4,
+          "endSec": 2.58
+        },
+        {
+          "word": "gắt.",
+          "startSec": 2.58,
+          "endSec": 2.8
+        },
+        {
+          "word": "Để",
+          "startSec": 2.98,
+          "endSec": 3.34
+        },
+        {
+          "word": "nước",
+          "startSec": 3.34,
+          "endSec": 3.5
+        },
+        {
+          "word": "nghỉ",
+          "startSec": 3.5,
+          "endSec": 3.66
+        },
+        {
+          "word": "sống",
+          "startSec": 3.66,
+          "endSec": 3.84
+        },
+        {
+          "word": "khoảng",
+          "startSec": 3.84,
+          "endSec": 4.06
+        },
+        {
+          "word": "92°C",
+          "startSec": 4.06,
+          "endSec": 4.86
+        },
+        {
+          "word": "là",
+          "startSec": 4.86,
+          "endSec": 5.02
+        },
+        {
+          "word": "đẹp.",
+          "startSec": 5.02,
+          "endSec": 5.28
+        }
+      ],
+      "translations": {
+        "en": {
+          "title": "Water temperature control",
+          "displayText": "2) Avoid 100°C boiling water — let it cool to about 92°C.",
+          "ttsText": "Two: skip rolling boiling water because it scorches the grounds into harsh bitterness. Letting it rest around ninety two degrees Celsius hits the sweet spot."
+        }
+      },
+      "normalizedTtsText": "Hai: đừng dùng nước sôi sùng sục vì dễ làm cháy bột và đắng gắt. Để nước nghỉ xuống khoảng chín mươi hai độ xê là đẹp."
+    },
+    {
+      "id": "scene-04-bloom",
+      "type": "bloom",
+      "stepLabel": "VAR 03 / 03",
+      "title": "Ủ nở 2 nhịp đúng chuẩn",
+      "displayText": "3) Ủ 25ml trong 30 giây, rồi mới rót tiếp 70ml nước.",
+      "ttsText": "Ba: ủ nở trước khi châm đầy. Rót hai mươi lăm mi li lít nước, chờ ba mươi giây cho bột nở đều, rồi mới rót tiếp bảy mươi mi li lít.",
+      "imageAsset": null,
+      "audioFile": "/audio/scene-04-bloom.wav",
+      "startSec": 27.64,
+      "durationSec": 6.24,
+      "paddingAfterSec": 0.35,
+      "wordTimings": [
+        {
+          "word": "3",
+          "startSec": 0,
+          "endSec": 0.24
+        },
+        {
+          "word": "ủ",
+          "startSec": 0.24,
+          "endSec": 0.44
+        },
+        {
+          "word": "nở",
+          "startSec": 0.44,
+          "endSec": 0.6
+        },
+        {
+          "word": "trước",
+          "startSec": 0.6,
+          "endSec": 0.74
+        },
+        {
+          "word": "khi",
+          "startSec": 0.74,
+          "endSec": 0.88
+        },
+        {
+          "word": "châm",
+          "startSec": 0.88,
+          "endSec": 1.06
+        },
+        {
+          "word": "đầy.",
+          "startSec": 1.06,
+          "endSec": 1.34
+        },
+        {
+          "word": "Rốt",
+          "startSec": 1.48,
+          "endSec": 1.74
+        },
+        {
+          "word": "25",
+          "startSec": 1.74,
+          "endSec": 2.1
+        },
+        {
+          "word": "ml",
+          "startSec": 2.1,
+          "endSec": 2.42
+        },
+        {
+          "word": "ước",
+          "startSec": 2.42,
+          "endSec": 2.84
+        },
+        {
+          "word": "chờ",
+          "startSec": 2.84,
+          "endSec": 3
+        },
+        {
+          "word": "30",
+          "startSec": 3,
+          "endSec": 3.26
+        },
+        {
+          "word": "giây",
+          "startSec": 3.26,
+          "endSec": 3.48
+        },
+        {
+          "word": "cho",
+          "startSec": 3.48,
+          "endSec": 3.58
+        },
+        {
+          "word": "bộ",
+          "startSec": 3.58,
+          "endSec": 3.72
+        },
+        {
+          "word": "nở",
+          "startSec": 3.72,
+          "endSec": 3.92
+        },
+        {
+          "word": "đều,",
+          "startSec": 3.92,
+          "endSec": 4.14
+        },
+        {
+          "word": "rồi",
+          "startSec": 4.44,
+          "endSec": 4.54
+        },
+        {
+          "word": "mới",
+          "startSec": 4.54,
+          "endSec": 4.68
+        },
+        {
+          "word": "rốt",
+          "startSec": 4.68,
+          "endSec": 4.88
+        },
+        {
+          "word": "tiếp",
+          "startSec": 4.88,
+          "endSec": 5
+        },
+        {
+          "word": "70",
+          "startSec": 5,
+          "endSec": 5.3
+        },
+        {
+          "word": "ml.",
+          "startSec": 5.3,
+          "endSec": 5.68
+        }
+      ],
+      "translations": {
+        "en": {
+          "title": "Two-stage bloom pour",
+          "displayText": "3) Bloom with 25ml for 30s, then pour 70ml more water.",
+          "ttsText": "Three: bloom before filling. Pour twenty five milliliters of water, wait thirty seconds for the grounds to swell evenly, then pour seventy milliliters more."
+        }
+      },
+      "normalizedTtsText": "Ba: ủ nở trước khi châm đầy. Rót hai mươi lăm mi li lít nước, chờ ba mươi giây cho bột nở đều, rồi mới rót tiếp bảy mươi mi li lít."
+    },
+    {
+      "id": "scene-05-extraction",
+      "type": "extraction",
+      "stepLabel": "EXTRACTION",
+      "title": "Nhịp chiết xuất & hoàn thiện",
+      "displayText": "Chiết xuất ~4–5 phút → ~50ml đậm sánh + 25g sữa đặc & đá.",
+      "ttsText": "Chiết xuất lý tưởng trong bốn đến năm phút, thu khoảng năm mươi mi li lít cà phê đậm. Thêm hai mươi lăm gam sữa đặc và đá là tròn vị.",
+      "imageAsset": null,
+      "audioFile": "/audio/scene-05-extraction.wav",
+      "startSec": 34.23,
+      "durationSec": 6.48,
+      "paddingAfterSec": 0.35,
+      "wordTimings": [
+        {
+          "word": "Chiếc",
+          "startSec": 0,
+          "endSec": 0.26
+        },
+        {
+          "word": "xuất",
+          "startSec": 0.26,
+          "endSec": 0.4
+        },
+        {
+          "word": "lý",
+          "startSec": 0.4,
+          "endSec": 0.56
+        },
+        {
+          "word": "tưởng",
+          "startSec": 0.56,
+          "endSec": 0.76
+        },
+        {
+          "word": "trong",
+          "startSec": 0.76,
+          "endSec": 0.92
+        },
+        {
+          "word": "4",
+          "startSec": 0.92,
+          "endSec": 1.12
+        },
+        {
+          "word": "-5",
+          "startSec": 1.12,
+          "endSec": 1.5
+        },
+        {
+          "word": "phút",
+          "startSec": 1.5,
+          "endSec": 1.9
+        },
+        {
+          "word": "thu",
+          "startSec": 1.9,
+          "endSec": 2.16
+        },
+        {
+          "word": "khoảng",
+          "startSec": 2.16,
+          "endSec": 2.46
+        },
+        {
+          "word": "50ml",
+          "startSec": 2.46,
+          "endSec": 3.14
+        },
+        {
+          "word": "cà",
+          "startSec": 3.14,
+          "endSec": 3.62
+        },
+        {
+          "word": "phê",
+          "startSec": 3.62,
+          "endSec": 3.76
+        },
+        {
+          "word": "đậm,",
+          "startSec": 3.76,
+          "endSec": 4.2
+        },
+        {
+          "word": "thêm",
+          "startSec": 4.32,
+          "endSec": 4.46
+        },
+        {
+          "word": "25g",
+          "startSec": 4.46,
+          "endSec": 5.02
+        },
+        {
+          "word": "sữa",
+          "startSec": 5.02,
+          "endSec": 5.28
+        },
+        {
+          "word": "đặc",
+          "startSec": 5.28,
+          "endSec": 5.46
+        },
+        {
+          "word": "và",
+          "startSec": 5.46,
+          "endSec": 5.6
+        },
+        {
+          "word": "đá",
+          "startSec": 5.6,
+          "endSec": 5.8
+        },
+        {
+          "word": "là",
+          "startSec": 5.8,
+          "endSec": 5.88
+        },
+        {
+          "word": "tròn",
+          "startSec": 5.88,
+          "endSec": 6.1
+        },
+        {
+          "word": "vị.",
+          "startSec": 6.1,
+          "endSec": 6.28
+        }
+      ],
+      "translations": {
+        "en": {
+          "title": "Extraction pace & finish",
+          "displayText": "Extract ~4–5 min → ~50ml rich brew + 25g condensed milk & ice.",
+          "ttsText": "Ideal extraction takes four to five minutes, yielding about fifty milliliters of rich coffee. Add twenty five grams of condensed milk and ice for balance."
+        }
+      },
+      "normalizedTtsText": "Chiết xuất lý tưởng trong bốn đến năm phút, thu khoảng năm mươi mi li lít cà phê đậm. Thêm hai mươi lăm gam sữa đặc và đá là tròn vị."
+    },
+    {
+      "id": "scene-06-summary-card",
+      "type": "summary-card",
+      "stepLabel": "SPEC CARD",
+      "title": "Thẻ tỷ lệ & chi phí ước tính",
+      "displayText": "Chi phí tham khảo ~10K/ly. Lưu thẻ tỷ lệ này để sáng mai thử nhé!",
+      "ttsText": "Tự pha chỉ khoảng mười nghìn, rẻ hơn nhiều so với ngoài quán. Lưu lại thẻ tỷ lệ này để sáng mai thử ngay nhé!",
+      "imageAsset": null,
+      "audioFile": "/audio/scene-06-summary-card.wav",
+      "startSec": 41.06,
+      "durationSec": 5.44,
+      "paddingAfterSec": 0.4,
+      "wordTimings": [
+        {
+          "word": "Tự",
+          "startSec": 0,
+          "endSec": 0.18
+        },
+        {
+          "word": "pha",
+          "startSec": 0.18,
+          "endSec": 0.4
+        },
+        {
+          "word": "chỉ",
+          "startSec": 0.4,
+          "endSec": 0.54
+        },
+        {
+          "word": "khoảng",
+          "startSec": 0.54,
+          "endSec": 0.78
+        },
+        {
+          "word": "10",
+          "startSec": 0.78,
+          "endSec": 0.96
+        },
+        {
+          "word": ".000,",
+          "startSec": 0.96,
+          "endSec": 1.18
+        },
+        {
+          "word": "rẻ",
+          "startSec": 1.5,
+          "endSec": 1.74
+        },
+        {
+          "word": "hơn",
+          "startSec": 1.74,
+          "endSec": 1.86
+        },
+        {
+          "word": "nhiều",
+          "startSec": 1.86,
+          "endSec": 2.04
+        },
+        {
+          "word": "so",
+          "startSec": 2.04,
+          "endSec": 2.2
+        },
+        {
+          "word": "với",
+          "startSec": 2.2,
+          "endSec": 2.34
+        },
+        {
+          "word": "ngoài",
+          "startSec": 2.34,
+          "endSec": 2.52
+        },
+        {
+          "word": "quán,",
+          "startSec": 2.52,
+          "endSec": 2.8
+        },
+        {
+          "word": "lưu",
+          "startSec": 3.14,
+          "endSec": 3.32
+        },
+        {
+          "word": "lại",
+          "startSec": 3.32,
+          "endSec": 3.4
+        },
+        {
+          "word": "thể",
+          "startSec": 3.4,
+          "endSec": 3.58
+        },
+        {
+          "word": "tỉ",
+          "startSec": 3.58,
+          "endSec": 3.76
+        },
+        {
+          "word": "lệ",
+          "startSec": 3.76,
+          "endSec": 3.92
+        },
+        {
+          "word": "này",
+          "startSec": 3.92,
+          "endSec": 4.08
+        },
+        {
+          "word": "để",
+          "startSec": 4.08,
+          "endSec": 4.2
+        },
+        {
+          "word": "sáng",
+          "startSec": 4.2,
+          "endSec": 4.42
+        },
+        {
+          "word": "mai",
+          "startSec": 4.42,
+          "endSec": 4.6
+        },
+        {
+          "word": "thử",
+          "startSec": 4.6,
+          "endSec": 4.78
+        },
+        {
+          "word": "ngay",
+          "startSec": 4.78,
+          "endSec": 4.96
+        },
+        {
+          "word": "nhé!",
+          "startSec": 4.96,
+          "endSec": 5.16
+        }
+      ],
+      "translations": {
+        "en": {
+          "title": "Ratio spec card & estimated cost",
+          "displayText": "Estimated ~10K/cup. Save this ratio card to try tomorrow morning!",
+          "ttsText": "Home brewing costs around ten thousand dong, far less than a cafe cup. Save this ratio card to try tomorrow morning!"
+        }
+      },
+      "normalizedTtsText": "Tự pha chỉ khoảng mười nghìn, rẻ hơn nhiều so với ngoài quán. Lưu lại thẻ tỷ lệ này để sáng mai thử ngay nhé!"
+    }
+  ],
+  "theme": "clean-paper"
+}

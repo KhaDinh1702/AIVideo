@@ -1,0 +1,26 @@
+# Node.js dependencies and build outputs
+node_modules/
+*/node_modules/
+dist/
+*/dist/
+
+# Python virtual environments and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Generated video outputs and audio renders
+out/
+video-engine/public/audio/
+
+# Environment and OS artifacts
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+Thumbs.db

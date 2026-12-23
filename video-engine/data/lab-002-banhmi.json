@@ -1,0 +1,303 @@
+{
+  "id": "lab-002-banhmi",
+  "labCode": "LAB #002",
+  "series": "STUDIO",
+  "channel": "Viet Pantry Lab",
+  "topLabel": "LAB #002 · VIET PANTRY LAB",
+  "theme": "grid-cream",
+  "lang": "vi",
+  "supportedLangs": [
+    "vi",
+    "en"
+  ],
+  "title": "Banhmi",
+  "subtitle": "",
+  "disclaimer": "",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "paddingSec": 0.35,
+    "tailHoldSec": 0.4
+  },
+  "audio": {
+    "fullAudioPath": "/audio/lab-002-banhmi/episode_full.wav",
+    "bgmPath": null,
+    "bgmVolumeDb": -20,
+    "voiceId": "Adam bựa",
+    "useWhisper": true,
+    "ttsMode": "vieneu",
+    "totalDurationSec": 14.62
+  },
+  "hostIntro": {
+    "enabled": true,
+    "slot": "intro",
+    "frameStyle": "box4x3",
+    "titleTop": "VIET PANTRY LAB",
+    "subtitleEpisode": "LAB #002 · Banhmi",
+    "ttsText": "Không cần quán, không cần đoán. Viet Pantry Lab — hôm nay: giải phẫu ổ bánh mì hoàn hảo.",
+    "audioFile": "audio/lab-002-banhmi/intro_dynamic.wav",
+    "durationSec": 5.87,
+    "sfxFile": "assets/sfx/intro_tick.wav",
+    "transitionType": "expand-grid",
+    "transitionFrames": 14,
+    "overlayStartSec": 0.25,
+    "overlayEndSec": 3.4,
+    "showRetroVignette": true,
+    "ttsCacheHash": "f2c268e219230639",
+    "normalizedTtsText": "Không cần quán, không cần đoán. Viet Pantry Lab, hôm nay: giải phẫu ổ bánh mì hoàn hảo.",
+    "ttsDurationSec": 5.52
+  },
+  "hostOutro": {
+    "enabled": false,
+    "slot": "outro",
+    "frameStyle": "box4x3",
+    "titleTop": "VIET PANTRY LAB",
+    "subtitleEpisode": "",
+    "ttsText": "",
+    "audioFile": "audio/lab-002-banhmi/outro_dynamic.wav",
+    "durationSec": 3,
+    "transitionType": "fade-grid",
+    "transitionFrames": 12,
+    "overlayStartSec": 0.2,
+    "overlayEndSec": 2.5,
+    "showRetroVignette": true
+  },
+  "summaryCard": {
+    "eyebrow": "LAB #002 • TÓM TẮT",
+    "cardTitle": "Banhmi",
+    "badgeText": "LƯU LẠI",
+    "footerText": "Lưu lại để xem lại khi cần",
+    "footerBrand": "Viet Pantry Lab",
+    "showCostChart": false
+  },
+  "specItems": [],
+  "costCompare": {
+    "title": "SO SÁNH CHI PHÍ",
+    "unitLabel": "",
+    "homeLabel": "Tự làm",
+    "homeCostK": 0,
+    "marketLabel": "Mua ngoài",
+    "marketCostMinK": 0,
+    "marketCostMaxK": 0
+  },
+  "scenes": [
+    {
+      "id": "scene-03-compare",
+      "type": "friction-motion",
+      "stepLabel": "02 / SO SÁNH",
+      "title": "Khác biệt cốt lõi",
+      "displayText": "Cùng một loại nguyên liệu, sao có ổ bánh mì giòn rụm tới miếng cuối, còn có ổ mới mua năm phút đã ỉu xìu? Bí mật nằm ở cấu trúc tầng bên trong.",
+      "ttsText": "Cùng một loại nguyên liệu, sao có ổ bánh mì giòn rụm tới miếng cuối, còn có ổ mới mua năm phút đã ỉu xìu? Bí mật nằm ở cấu trúc tầng bên trong.",
+      "imageAsset": null,
+      "visual": {
+        "leftTitle": "Cách cũ",
+        "leftNote": "Mô tả điểm hạn chế",
+        "rightTitle": "Cách tối ưu",
+        "rightNote": "Mô tả lợi ích rõ ràng",
+        "svgAsset": "/assets/banh-mi.svg",
+        "clipId": null
+      },
+      "audioFile": "/audio/lab-002-banhmi/scene-03-compare.wav",
+      "startSec": 5.87,
+      "durationSec": 8.0,
+      "paddingAfterSec": 0.35,
+      "wordTimings": [
+        {
+          "word": "Cùng",
+          "startSec": 0.0,
+          "endSec": 0.2
+        },
+        {
+          "word": "một",
+          "startSec": 0.2,
+          "endSec": 0.36
+        },
+        {
+          "word": "loại",
+          "startSec": 0.36,
+          "endSec": 0.58
+        },
+        {
+          "word": "nguyên",
+          "startSec": 0.58,
+          "endSec": 0.8
+        },
+        {
+          "word": "liệu,",
+          "startSec": 0.8,
+          "endSec": 1.04
+        },
+        {
+          "word": "sao",
+          "startSec": 1.3,
+          "endSec": 1.46
+        },
+        {
+          "word": "có",
+          "startSec": 1.46,
+          "endSec": 1.64
+        },
+        {
+          "word": "ổ",
+          "startSec": 1.64,
+          "endSec": 1.82
+        },
+        {
+          "word": "bánh",
+          "startSec": 1.82,
+          "endSec": 1.98
+        },
+        {
+          "word": "mì",
+          "startSec": 1.98,
+          "endSec": 2.3
+        },
+        {
+          "word": "giòn",
+          "startSec": 2.3,
+          "endSec": 2.54
+        },
+        {
+          "word": "dụng",
+          "startSec": 2.54,
+          "endSec": 2.84
+        },
+        {
+          "word": "tới",
+          "startSec": 2.84,
+          "endSec": 2.98
+        },
+        {
+          "word": "miếng",
+          "startSec": 2.98,
+          "endSec": 3.22
+        },
+        {
+          "word": "cuối,",
+          "startSec": 3.22,
+          "endSec": 3.5
+        },
+        {
+          "word": "còn",
+          "startSec": 3.7,
+          "endSec": 3.8
+        },
+        {
+          "word": "có",
+          "startSec": 3.8,
+          "endSec": 4.02
+        },
+        {
+          "word": "ổ",
+          "startSec": 4.02,
+          "endSec": 4.28
+        },
+        {
+          "word": "mới",
+          "startSec": 4.28,
+          "endSec": 4.46
+        },
+        {
+          "word": "mua",
+          "startSec": 4.46,
+          "endSec": 4.72
+        },
+        {
+          "word": "5",
+          "startSec": 4.72,
+          "endSec": 4.82
+        },
+        {
+          "word": "phút",
+          "startSec": 4.82,
+          "endSec": 5.1
+        },
+        {
+          "word": "đã",
+          "startSec": 5.1,
+          "endSec": 5.24
+        },
+        {
+          "word": "yểu",
+          "startSec": 5.24,
+          "endSec": 5.44
+        },
+        {
+          "word": "siêu,",
+          "startSec": 5.44,
+          "endSec": 5.72
+        },
+        {
+          "word": "bí",
+          "startSec": 6.02,
+          "endSec": 6.18
+        },
+        {
+          "word": "mật",
+          "startSec": 6.18,
+          "endSec": 6.34
+        },
+        {
+          "word": "nằm",
+          "startSec": 6.34,
+          "endSec": 6.62
+        },
+        {
+          "word": "ở",
+          "startSec": 6.62,
+          "endSec": 6.64
+        },
+        {
+          "word": "cấu",
+          "startSec": 6.64,
+          "endSec": 6.82
+        },
+        {
+          "word": "trúc",
+          "startSec": 6.82,
+          "endSec": 6.98
+        },
+        {
+          "word": "tầng",
+          "startSec": 6.98,
+          "endSec": 7.14
+        },
+        {
+          "word": "bên",
+          "startSec": 7.14,
+          "endSec": 7.3
+        },
+        {
+          "word": "trong.",
+          "startSec": 7.3,
+          "endSec": 7.54
+        }
+      ],
+      "ttsCacheHash": "f3e0339e564cb0b9",
+      "normalizedTtsText": "Cùng một loại nguyên liệu, sao có ổ bánh mì giòn rụm tới miếng cuối, còn có ổ mới mua năm phút đã ỉu xìu? Bí mật nằm ở cấu trúc tầng bên trong."
+    },
+    {
+      "id": "scene-04-key",
+      "type": "step-card",
+      "stepLabel": "03 / KẾT LUẬN",
+      "title": "Điểm chốt đáng nhớ",
+      "displayText": "",
+      "ttsText": "",
+      "imageAsset": null,
+      "visual": {
+        "badge": "GHI NHỚ",
+        "highlightValue": "",
+        "highlightUnit": "",
+        "bullets": []
+      },
+      "audioFile": "/audio/lab-002-banhmi/scene-04-key.wav",
+      "startSec": 14.22,
+      "durationSec": 0.0,
+      "paddingAfterSec": 0.4,
+      "wordTimings": [],
+      "ttsCacheHash": "99dbabbedfa19fb5",
+      "normalizedTtsText": ""
+    }
+  ]
+}

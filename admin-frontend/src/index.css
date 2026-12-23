@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  --ui-bg: #f4f5f7;
+  --ui-surface: #ffffff;
+  --ui-subtle: #f9fafb;
+  --ui-border: #e5e7eb;
+  --ui-ink: #111827;
+  --ui-muted: #6b7280;
+  --ui-accent: #2563eb;
+  --ui-success: #16a34a;
+  --ui-warn: #d97706;
+  --ui-danger: #dc2626;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  background-color: var(--ui-bg);
+  color: var(--ui-ink);
+}
+
+.font-mono-studio {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Calm, unobtrusive thin scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #d1d5db transparent;
+}

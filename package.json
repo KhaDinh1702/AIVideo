@@ -1,0 +1,12 @@
+{
+  "name": "viet-pantry-lab-video",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:backend": "npm --prefix admin-backend run dev",
+    "dev:admin": "npm --prefix admin-frontend run dev",
+    "dev:engine": "npm --prefix video-engine run dev",
+    "test:all": "npm --prefix admin-backend test && npm --prefix admin-frontend test && npm --prefix video-engine test",
+    "build:all": "npm --prefix admin-backend run typecheck && npm --prefix admin-frontend run build && npm --prefix video-engine run build"
+  }
+}
